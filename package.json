@@ -1,0 +1,46 @@
+{
+  "name": "evi-next-js-function-calling",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://github.com/humeai/evi/evi-next-js-function-calling",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.53",
+    "@google/genai": "^1.47.0",
+    "@humeai/voice-react": "^0.3.0-beta.2",
+    "@radix-ui/react-slot": "^1.2.4",
+    "@radix-ui/react-toggle": "^1.1.10",
+    "@types/react-virtualized": "^9.22.3",
+    "ai": "^6.0.141",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "firebase": "^12.11.0",
+    "framer-motion": "^12.38.0",
+    "geist": "^1.7.0",
+    "hume": "^0.15.15",
+    "lucide-react": "^1.7.0",
+    "next": "^16.2.1",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-virtualized": "^9.22.6",
+    "remeda": "^2.33.6",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "@types/node": "25.5.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5"
+  }
+}
